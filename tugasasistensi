@@ -1,0 +1,16 @@
+
+#include <stdio.h>
+
+int main()
+{
+    int Celcius,reamur,kelvin,fahrenheit;
+    printf("Masukkan suhu dalam Celcius = \n");
+    scanf("%d",&Celcius);
+    
+    fahrenheit = (Celcius*1.8) + 32;
+    kelvin = Celcius + 273.15;
+    reamur = 4*Celcius/5;
+    
+    printf(" Suhu dalam Kelvin = %d \n Suhu dalam Fahrenheit = %d \n Suhu dalam Reamur = %d",kelvin,fahrenheit,reamur);
+    return 0;
+}
